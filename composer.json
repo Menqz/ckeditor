@@ -20,7 +20,7 @@
     "require": {
         "php": ">=7.0.0",
         "laravel/framework": ">=7.0",
-        "menqz/menqz-admin": "~1.0",
+        "menqz/menqz-admin": "*",
         "ckeditor/ckeditor": "4.21"
     },
     "require-dev": {
