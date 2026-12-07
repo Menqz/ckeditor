@@ -1,0 +1,42 @@
+{
+    "name": "menqz/ckeditor",
+    "description": "Integrate CKEDITOR into MenqzAdmin",
+    "type": "library",
+    "keywords": [
+        "menqz-admin",
+        "wysiwyg",
+        "extension",
+        "editor",
+        "CKEditor"
+    ],
+    "homepage": "https://github.com/menqz/ckeditor",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "menqz-admin",
+            "email": "contato@menqz.com.br"
+        }
+    ],
+    "require": {
+        "php": ">=7.0.0",
+        "laravel/framework": ">=7.0",
+        "menqz/menqz-admin": "~1.0",
+        "ckeditor/ckeditor": "4.21"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "~6.0",
+        "laravel/laravel": "~7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MenqzAdmin\\Admin\\CKEditor\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MenqzAdmin\\Admin\\CKEditor\\CKEditorServiceProvider"
+            ]
+        }
+    }
+}
